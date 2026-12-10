@@ -8,3 +8,7 @@ class Solution:
             
             seen.add(num)
         return False        
+
+
+    # Time Complexity: O(n)
+    # Space Complexity: O(n)
