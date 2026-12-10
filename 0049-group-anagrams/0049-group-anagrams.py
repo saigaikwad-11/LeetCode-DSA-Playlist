@@ -9,3 +9,8 @@ class Solution:
             key = tuple(count)  
             anagrams_dict[key].append(s)
         return list(anagrams_dict.values())      
+
+
+
+    # Time = o(n*k)
+    # Space = o(n*k) 
