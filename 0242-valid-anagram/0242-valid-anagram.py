@@ -10,3 +10,8 @@ class Solution:
             countT[t[i]] = 1 + countT.get(t[i], 0)
 
         return countS == countT
+
+
+
+    # Time Complexity: O(n)
+    # Space Complexity: O(1)
