@@ -24,6 +24,9 @@ class Solution:
         return dummy.next    
 
         
-
+     
+    # Time Complexity: O(max(m, n))
+    # Auxiliary Space Complexity: O(1)
+    # Output Space Complexity: O(max(m, n)) 
 
 
